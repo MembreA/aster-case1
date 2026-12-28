@@ -163,8 +163,6 @@ En résumé, la baisse est reproduite, mais son ampleur dépend de la méthode. 
 2. Appliquer les méthodes ci-dessus dans Fiji et reporter les valeurs dans `fiji_results.csv`.
 3. Exécuter le notebook dans l’ordre.
 
-**[À COMPLÉTER par D : versions de Python, pandas et matplotlib]**
-
 ## Assistance technique et IA
 - Claude a aidé à suivre les étapes dans Fiji, à vérifier le seuil et à rédiger ce texte.
 -A servi à expliquer Git, à résoudre des erreurs 
